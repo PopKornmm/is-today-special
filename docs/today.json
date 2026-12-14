@@ -1,19 +1,21 @@
 {
-  "generatedAt": "2026-12-13T12:07:07.000Z",
-  "date": "12-13",
-  "label": "December 13",
-  "special": false,
-  "slot": 348,
-  "reasons": [],
+  "generatedAt": "2026-12-14T12:57:27.789Z",
+  "date": "12-14",
+  "label": "December 14",
+  "special": true,
+  "slot": 349,
+  "reasons": [
+    {
+      "kind": "flagged",
+      "label": "Flagged day",
+      "title": "One of the 36 flagged dailies",
+      "summary": "36 dailies a year carry an internal marker in the game data. It does not mean harder: flagged boards lean a touch friendlier. What the flag means is still an open question."
+    }
+  ],
   "accidents": [],
-  "flagged": false,
-  "next": {
-    "date": "12-14",
-    "label": "December 14",
-    "title": "One of the 36 flagged dailies",
-    "inDays": 1
-  },
+  "flagged": true,
+  "next": null,
   "todaysAnswerUrl": "https://www.solvingwordscapes.com/category/daily/",
   "sourceUrl": "https://www.solvingwordscapes.com/wordscapes-daily-puzzles-study/",
-  "line": "December 13: a regular Wordscapes daily. Next special daily: December 14 (One of the 36 flagged dailies), in 1 day."
+  "line": "December 14: SPECIAL — One of the 36 flagged dailies"
 }
