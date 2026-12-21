@@ -1,19 +1,27 @@
 {
-  "generatedAt": "2026-12-20T03:59:02.656Z",
-  "date": "12-20",
-  "label": "December 20",
+  "generatedAt": "2026-12-21T04:30:29.056Z",
+  "date": "12-21",
+  "label": "December 21",
   "special": false,
-  "slot": 355,
+  "slot": 356,
   "reasons": [],
-  "accidents": [],
+  "accidents": [
+    {
+      "kind": "accident",
+      "label": "Calendar accident",
+      "title": "National Crossword Puzzle Day serves FINANCE",
+      "summary": "A crossword game had exactly one date to nail, the anniversary of the first crossword (1913). It serves FINANCE.",
+      "word": "FINANCE"
+    }
+  ],
   "flagged": false,
   "next": {
     "date": "12-26",
     "label": "December 26",
     "title": "The only holiday-themed daily of the year",
-    "inDays": 6
+    "inDays": 5
   },
   "todaysAnswerUrl": "https://www.solvingwordscapes.com/category/daily/",
   "sourceUrl": "https://www.solvingwordscapes.com/wordscapes-daily-puzzles-study/",
-  "line": "December 20: a regular Wordscapes daily. Next special daily: December 26 (The only holiday-themed daily of the year), in 6 days."
+  "line": "December 21: a regular Wordscapes daily. Next special daily: December 26 (The only holiday-themed daily of the year), in 5 days."
 }
