@@ -1,19 +1,23 @@
 {
-  "generatedAt": "2026-12-25T04:58:40.547Z",
-  "date": "12-25",
-  "label": "December 25",
-  "special": false,
-  "slot": 360,
-  "reasons": [],
+  "generatedAt": "2026-12-26T04:57:19.304Z",
+  "date": "12-26",
+  "label": "December 26",
+  "special": true,
+  "slot": 361,
+  "reasons": [
+    {
+      "kind": "holiday",
+      "label": "Holiday daily",
+      "title": "The only holiday-themed daily of the year",
+      "summary": "Pinned to a fixed date even though Hanukkah moves. The lone survivor of the December 2024 holiday event.",
+      "word": "MENORAH",
+      "pageUrl": "https://www.solvingwordscapes.com/december-26/"
+    }
+  ],
   "accidents": [],
   "flagged": false,
-  "next": {
-    "date": "12-26",
-    "label": "December 26",
-    "title": "The only holiday-themed daily of the year",
-    "inDays": 1
-  },
+  "next": null,
   "todaysAnswerUrl": "https://www.solvingwordscapes.com/category/daily/",
   "sourceUrl": "https://www.solvingwordscapes.com/wordscapes-daily-puzzles-study/",
-  "line": "December 25: a regular Wordscapes daily. Next special daily: December 26 (The only holiday-themed daily of the year), in 1 day."
+  "line": "December 26: SPECIAL — The only holiday-themed daily of the year"
 }
